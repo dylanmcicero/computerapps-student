@@ -8,7 +8,14 @@
 
 [See the latest release details](https://github.com/dylanmcicero/computerapps-student/releases/latest)
 
-> **Available now — Windows 10/11 (64-bit).** Select the ZIP download above. 
+> **Available now — Windows 10/11 (64-bit).** Select the ZIP download above.
+
+### Guided network troubleshooting
+
+Use a simulated Linux terminal to investigate a network incident and identify its root cause.
+
+![Guided network troubleshooting lab showing an incident report, network map, and simulated terminal output](assets/computer-applications-guided-lab.png)
+
 
 ### How to install
 
